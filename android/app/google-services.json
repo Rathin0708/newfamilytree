@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "417736739928",
+    "firebase_url": "https://family-tree-project-fabf2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "family-tree-project-fabf2",
+    "storage_bucket": "family-tree-project-fabf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417736739928:android:6fed9ef8ca86ec12ea4e2d",
+        "android_client_info": {
+          "package_name": "com.example.family_tree_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "417736739928-60199omt8tub44ad2f293rl3fknl0ld2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYCqUDlR0e5x76oA2kG5bmwdVL7PtRNo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "417736739928-60199omt8tub44ad2f293rl3fknl0ld2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "417736739928-epq9jq9u03ln8o14mavoe0gdjt08s6ne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.familyTreeFirebase"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417736739928:android:ce0341d5a8323ba7ea4e2d",
+        "android_client_info": {
+          "package_name": "com.example.iedeo_famly_tree1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "417736739928-60199omt8tub44ad2f293rl3fknl0ld2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYCqUDlR0e5x76oA2kG5bmwdVL7PtRNo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "417736739928-60199omt8tub44ad2f293rl3fknl0ld2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "417736739928-epq9jq9u03ln8o14mavoe0gdjt08s6ne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.familyTreeFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
